@@ -1,6 +1,8 @@
-num = int(input("Enter your number here: "));
+# num = int(input("Enter your number here: "));
 
-if num % 2 == 0:
-    print("Given number is an Even number.");
-else:
-    print("Given number is an Odd number."); 
+# if num % 2 == 0:
+#     print("Given number is an Even number.");
+# else:
+#     print("Given number is an Odd number."); 
+
+  
