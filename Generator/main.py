@@ -22,4 +22,3 @@ print(list(num2))     #The second result will be empty----
 #     with open(filepath) as file:
 #         for line in file:
 #             yield line.strip()
-

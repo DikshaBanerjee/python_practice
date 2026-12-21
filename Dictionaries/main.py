@@ -11,38 +11,48 @@ print(student.get("email"))
 
 student["email"] = "abc@example.com"
 student["age"] = 26
-
-student.pop("email")
-student.popitem()
-del student["age"]
-student.clear()
 print(student)
+
+# student.pop("email")
+# print(student)
+# student.popitem()
+# print(student)
+# del student["age"]
+# print(student)
+# student.clear()
+# print(student)
 
 student.update({
     "name" : "Diksha",
     "age" : 27,
     "city" : "delhi"
 })
+print(student)
 
 print(student.keys())
 print(student.values())
 print(student.items())
 
+print(" ")
+print(" ")
+print(" ")
 for i in student:
     print(i);
 
+print(" ")
 for i in student.values():
     print(i);
 
+print(" ")
 for i in student.items():
     print(i);
 
 print("class" in student)
-print(student)
 
 copy_student = student.copy()
 copy_student["name"] = "Piku"
 print(copy_student)
+print(student)
 
 user = {
     "id" : 1,
